@@ -145,4 +145,4 @@ Data stored in MongoDB
 Response returned to frontend
 
 🔀 Data Flow
-User → React → API → Backend → NLP Models → Database → Response → UI
+User → React → API → Backend → NLP Models → Databases → Response → UI
